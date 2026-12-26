@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Tyuiu.MarkovaVO.Sprint7.ProjectV15.Lib/Tyuiu.MarkovaVO.Sprint7.ProjectV15.Lib.csproj" />
+  <Project Path="Tyuiu.MarkovaVO.Sprint7.ProjectV15.Test/Tyuiu.MarkovaVO.Sprint7.ProjectV15.Test.csproj" />
+  <Project Path="Tyuiu.MarkovaVO.Sprint7.ProjectV15/Tyuiu.MarkovaVO.Sprint7.ProjectV15.csproj" />
+</Solution>
